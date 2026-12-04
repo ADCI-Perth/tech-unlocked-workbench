@@ -251,6 +251,10 @@ About 7 minutes. Answers are at the end.
 
 **Cloud computing** means using computing resources (processing, storage, software) that run in someone else's data centre, over the internet, and paying for what you use. There is no actual cloud: "the cloud" is simply **other people's computers**, in large data centres.
 
+![Inside a data centre: long rows of metal racks, each holding many servers, in a cool, tidy room. This is what "the cloud" really looks like.](fig/data-centre.jpg)
+
+*Photo: Carl Lender from Sunrise, USA, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_%2822370909788%29.jpg).*
+
 Before the cloud, a business that needed a server had to buy one, find a room for it, keep it cool, update it and replace it every few years. With the cloud, it rents what it needs, when it needs it.
 
 You already use the cloud: web email, online photo storage, streaming services, Google Docs and Microsoft 365, and every browser tool in this course (JSLinux, CyberChef and diagrams.net are web pages that run in your browser, delivered from servers).
