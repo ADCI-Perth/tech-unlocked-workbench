@@ -45,7 +45,21 @@ Your employer's IT team may block some tools or settings. That is fine:
 
 ## Course files
 
-Some practice tasks use files, such as worksheets, a server log and three "mystery" files. Each task links to the files it needs, or you can download them all at once in the [course files zip](../episodes/data/course-files.zip). Unzip it into a folder you can find again.
+Some practice tasks use files, such as Word worksheets, a server log and three "mystery" files. Each task links to the files it needs, or you can download them all at once in the [course files zip](../episodes/data/course-files.zip). Unzip it into a folder you can find again.
+
+## Filling in the Word worksheets
+
+Each week's practice task has a worksheet to fill in. It is a Word file (`.docx`).
+
+1. Click the worksheet link in the practice task to download it. It goes to your **Downloads** folder.
+2. Open it. It opens in **Microsoft Word** on most computers. If you do not have Word, open [Word online](https://www.office.com) with your ADCI account, or upload it to **Google Docs**.
+3. Type your answers in the boxes and the empty table cells. To add a screenshot, click in the "Paste your screenshot here" box and press **Ctrl+V** (on a Mac, **Cmd+V**), or use **Insert > Pictures**.
+4. Save it with the name the task gives you (for example `computer_profile.docx`) in a folder you can find again.
+5. Hand in the Word file, or a PDF copy (in Word: **File > Save As**, then choose **PDF**).
+
+## Using AI in this course
+
+Please **do not use AI tools** such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Every worksheet ends with a short declaration that the work is your own.
 
 ## Privacy in this course
 

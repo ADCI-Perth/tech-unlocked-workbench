@@ -95,7 +95,13 @@ Take the Canvas quiz for Week 5 after you finish the Build. It has 6 questions d
 
 Submit at the end of the week:
 
-- `network_investigation.md` (or a Word or PDF copy): your completed [worksheet](files/week-5/network_investigation_worksheet.txt), with your diagram, screenshots and reflection.
+- `network_investigation.docx` (or a PDF copy): your completed [worksheet](files/week-5/network_investigation_worksheet.docx) (Word file), with your diagram, screenshots and reflection.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 Your tutor marks the portfolio. The quiz is marked automatically.
 
@@ -577,7 +583,7 @@ All of this usually happens in under a second.
 
 Download single files here, or every course file at once in the [course files zip](data/course-files.zip). Worksheets download as plain text (`.txt`): open one in any text editor, and save your copy with the name the task gives.
 
-- [network_investigation_worksheet.txt](files/week-5/network_investigation_worksheet.txt)
+- [network_investigation_worksheet.docx](files/week-5/network_investigation_worksheet.docx)
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -587,7 +593,13 @@ Download single files here, or every course file at once in the [course files zi
 
 Investigate how two real websites are found, reached and secured. Then turn what you learned about online safety into practical advice for a new staff member.
 
-Work in the [worksheet](files/week-5/network_investigation_worksheet.txt). Save your copy as `network_investigation.md`. Any text editor works, or you can copy it into Word or Google Docs and save it as a PDF.
+Download the [worksheet (Word file)](files/week-5/network_investigation_worksheet.docx) and fill it in. Save your copy as `network_investigation.docx`. It opens in Microsoft Word, in Word online or in Google Docs. If you have not used a Word file before, see *Filling in the Word worksheets* on the [course home page](index.md). You can hand in the Word file, or save it as a PDF and hand that in.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 **The two websites** (both public Australian organisations):
 
