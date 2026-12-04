@@ -294,10 +294,14 @@ for a in ASSETS:
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copyfile(os.path.join(SRC, a), dst)
 
-# lesson photos: Workbench serves episodes/fig/ next to the pages; credits stay under each photo
+# lesson photos: Workbench serves episodes/fig/ next to the pages; credits stay under each photo.
+# In dark mode the theme looks for NAME-dark.EXT and, if it is missing, colour-inverts the image
+# (meant for diagrams), which turns photos blue. An identical -dark copy keeps photos true to life.
 os.makedirs(os.path.join(EP, 'fig'), exist_ok=True)
 for a in sorted(IMAGES):
-    shutil.copyfile(os.path.join(SRC, a), os.path.join(EP, 'fig', posixpath.basename(a)))
+    stem, ext = os.path.splitext(posixpath.basename(a))
+    for name in (stem + ext, stem + '-dark' + ext):
+        shutil.copyfile(os.path.join(SRC, a), os.path.join(EP, 'fig', name))
 
 # one zip of every learner file, keeping the week folders
 with zipfile.ZipFile(os.path.join(EP, 'data', ZIP_NAME), 'w', zipfile.ZIP_DEFLATED) as z:
