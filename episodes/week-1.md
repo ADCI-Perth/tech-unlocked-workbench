@@ -159,17 +159,41 @@ You do not need to learn dates by heart. The point of this short history is to s
 
 The first electronic computers used **vacuum tubes**: glass tubes that act as on-off switches. ENIAC, finished in the United States in 1945, used about 18,000 tubes, weighed about 27 tonnes and filled a large room. Australia's first computer, **CSIRAC**, ran its first program in Sydney in 1949. It is now on display at Scienceworks in Melbourne. Tubes used a lot of power, ran hot and often burnt out.
 
+![Four small glass vacuum tubes, each about the size of a thumb, with metal parts inside and pins at the bottom.](fig/vacuum-tube.jpg)
+
+*Photo: Mister rf, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ECC82_RFT.jpg).*
+
+![Two women working at the control panels of ENIAC, which fill the walls of a large room.](fig/eniac.jpg)
+
+*Photo: United States Army, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC.gif).*
+
+![CSIRAC, Australia's first computer: rows of tall metal cabinets full of vacuum tubes, with an operator at the console.](fig/csirac.jpg)
+
+*Photo: CSIRO Archives, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3819_CSIR_Mk1_Computer.jpg).*
+
 #### 2. Transistors (mid-1950s to mid-1960s)
 
 The **transistor**, invented in 1947, does the same switching job as a tube, but it is much smaller, cooler and more reliable. Computers built from transistors were smaller and cheaper, and businesses and universities started to buy them.
+
+![A replica of the first transistor from 1947, a small metal and plastic device on a clear stand, next to a later, much smaller transistor.](fig/transistor.jpg)
+
+*Photo: Mister rf, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor_02.jpg).*
 
 #### 3. Integrated circuits (mid-1960s to early 1970s)
 
 An **integrated circuit**, or **microchip**, puts many transistors onto one small piece of silicon. Computers shrank from the size of a room to the size of a cabinet.
 
+![Two black integrated circuit chips with rows of metal legs on each side.](fig/ic-chips.jpg)
+
+*Photo: Kimmo Palosaari, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IC_DIP_chips.JPG).*
+
 #### 4. Microprocessors and personal computers (1970s onwards)
 
 A **microprocessor** puts a whole processor on one chip. The first one sold commercially, the Intel 4004 (1971), had about 2,300 transistors. Microprocessors made the **personal computer** possible: a computer cheap enough for one person to own. The Apple II (1977) and the IBM PC (1981) brought computers into homes and offices.
+
+![An opened Intel 4004 chip from 1971: the tiny silicon processor sits in the middle of a white ceramic case.](fig/intel-4004.jpg)
+
+*Photo: Science Museum, London, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intel_4004_open.jpg).*
 
 #### 5. Today: mobile, cloud and AI
 
@@ -252,9 +276,31 @@ Three more words you will see when you look up a computer's CPU:
 
 A **graphics processing unit (GPU)** is a second kind of processor. It is built to do thousands of simple calculations at once, which suits graphics, video and AI.
 
+**What a CPU looks like.** A desktop CPU is a flat square about 4 cm across. The top is a metal lid that carries heat away to a cooler (a metal block with a fan). The underside has hundreds of tiny gold contacts that connect it to the motherboard. In most laptops, tablets and phones the processor is soldered straight onto the board, so you cannot see it or swap it.
+
+![The top of a desktop CPU: a silver metal lid printed with the maker, model and clock speed (Intel Celeron G3930, 2.90 GHz) on a green square board.](fig/cpu-top.jpg)
+
+*Photo: Eric Gaba, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intel_CPU_Celeron_G3930_Kaby_Lake_top.jpg).*
+
+![The underside of the same CPU, covered in hundreds of tiny gold contact pads.](fig/cpu-bottom.jpg)
+
+*Photo: Eric Gaba, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intel_CPU_Celeron_G3930_Kaby_Lake_bottom.jpg).*
+
+![An empty CPU socket on a motherboard, with its metal clamp and lever open, ready for a CPU to be placed in it.](fig/cpu-socket.jpg)
+
+*Photo: Nayu Kim from Toronto, Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LGA_775_CPU_Socket.jpg).*
+
 ### The motherboard
 
 The **motherboard** is the main circuit board. Everything plugs into it or is built into it: the CPU, the RAM, the storage and the ports (USB, HDMI, audio). The wires that carry data between the parts are called the **bus**. The **power supply** turns mains electricity (or the battery's power) into the low voltages the parts need.
+
+![A desktop motherboard. The empty white square is the CPU socket; the long yellow and orange slots hold the RAM; the coloured slots along the bottom take extra cards such as a graphics card; the ports on the left edge are the USB, network, screen and audio sockets; the red connectors on the right are for storage drives.](fig/motherboard.jpg)
+
+*Photo: Evan-Amos, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A790GXH-128M-Motherboard.jpg).*
+
+![Inside an open desktop computer. The CPU is hidden under the metal cooler with copper pipes, the RAM sticks sit just below it, and the red graphics card (GPU) has been taken out of its slot and is resting in the case.](fig/inside-pc.jpg)
+
+*Photo: Kurt Kaiser, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Inside_a_desktop_computer_with_MSI_graphics_card.jpg).*
 
 ### Memory: RAM and ROM
 
@@ -265,6 +311,14 @@ The **motherboard** is the main circuit board. Everything plugs into it or is bu
 - RAM is **volatile**: everything in it is lost when the power goes off. That is why you lose unsaved work in a power cut.
 - More RAM lets you keep more programs and larger files open at once without slowing down.
 - Typical amounts today are 8 to 32 gigabytes (GB).
+
+![A long, thin desktop RAM stick with a red heat spreader and a row of gold contacts along its bottom edge.](fig/ram-desktop.jpg)
+
+*Photo: ElooKoN, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RAM_Module_%28SDRAM-DDR4%29.jpg).*
+
+![A shorter laptop RAM stick (called SO-DIMM): a green circuit board with memory chips and gold contacts along one edge.](fig/ram-laptop.jpg)
+
+*Photo: D-Kuru, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DDR_4_RAM_SO-DIMM_16GB_by_Micron-top_front_PNr%C2%B00840.jpg).*
 
 **ROM (read-only memory)** holds instructions that must survive when the power is off. The most important one is the **firmware** that starts the computer when you switch it on. On a PC this firmware is called **BIOS**, or **UEFI** on newer machines. It checks the hardware and then loads the operating system.
 
@@ -282,6 +336,18 @@ The **motherboard** is the main circuit board. Everything plugs into it or is bu
 | **USB flash drive, SD card** | Flash memory | Small and portable. |
 | **Optical disc (CD, DVD, Blu-ray)** | Patterns read by a laser | Now rare. |
 | **Cloud storage** | Drives in someone else's data centre, reached over the internet | OneDrive, Google Drive, iCloud. More on this in Week 6. |
+
+![A laptop hard disk drive with its cover removed, showing the shiny round disk (platter) and the arm that reads it.](fig/hdd-open.jpg)
+
+*Photo: Evan-Amos, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laptop-hard-drive-exposed.jpg).*
+
+![Left to right: a desktop hard disk drive seen from underneath, a small USB flash drive and a slim 2.5-inch solid-state drive.](fig/storage-trio.jpg)
+
+*Photo: User5515, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SEAGATE_HDD_%2B_KINGSTON_USB_16GB_%2B_SAMSUNG_SSD_500GB.jpg).*
+
+![A small M.2 solid-state drive, the kind used in many new laptops, with a microSD card on top to show how small it is.](fig/ssd-m2.jpg)
+
+*Photo: Phiarc, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M.2_2230_M-key_SSD_in_comparison_with_Micro-SD_card.jpg).*
 
 ### Input and output devices
 

@@ -137,6 +137,18 @@ The internet is not owned by one company. It works because every connected netwo
 
 At home, one small box usually does the jobs of the router, switch, access point and firewall together.
 
+![A white home Wi-Fi router with an aerial. A box like this is the router, switch, wireless access point and firewall in one.](fig/router.png)
+
+*Photo: Hayden Schiff, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TP-Link_TL-WR740N_router_HS1_transparent.png).*
+
+![A network switch in an office, with dozens of blue, yellow and green network cables plugged into its ports.](fig/switch.jpg)
+
+*Photo: Raysonho @ Open Grid Scheduler / Grid Engine, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg).*
+
+![A network (Ethernet) cable with its clear plastic RJ45 plug, the plug that clicks into a computer, switch or router.](fig/rj45.jpg)
+
+*Photo: www.heimnetzwerke.net, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patch_cable_with_RJ45_connector.jpg).*
+
 ### Packets
 
 Data does not travel across a network in one piece. It is split into small chunks called **packets**. Each packet carries:

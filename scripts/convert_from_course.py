@@ -84,6 +84,24 @@ def links(t, src_rel, page):
     return re.sub(r'(?<!!)\[([^\]]*)\]\(([^)\s]+)\)', fix, t)
 
 
+IMAGES = set()   # photos used by the lessons, copied to episodes/fig/
+
+
+def images(t, src_rel):
+    """Point lesson photos (kept in the course's assets/images/) at the Workbench figure folder."""
+    base = posixpath.dirname(src_rel)
+
+    def fix(m):
+        alt, url = m.group(1), m.group(2)
+        target = posixpath.normpath(posixpath.join(base, url))
+        if not target.startswith('assets/images/') or not os.path.isfile(os.path.join(SRC, target)):
+            PROBLEMS.append(f'unmapped image in {src_rel} -> {url}')
+            return m.group(0)
+        IMAGES.add(target)
+        return f'![{alt}](fig/{posixpath.basename(target)})'
+    return re.sub(r'!\[([^\]]*)\]\(([^)\s]+)\)', fix, t)
+
+
 def drop_nav(t):
     t = re.sub(r'^\[Back to[^\n]*\n?', '', t, flags=re.M)
     return re.sub(r'\s*·\s*\[Back to [^\]]*\]\([^)]*\)', '', t)
@@ -173,7 +191,7 @@ def site_wording(t):
 
 
 def clean(t, src_rel, page):
-    return callouts(site_wording(links(drop_nav(t), src_rel, page))).strip() + '\n'
+    return callouts(site_wording(links(images(drop_nav(t), src_rel), src_rel, page))).strip() + '\n'
 
 
 def read(rel):
@@ -276,6 +294,11 @@ for a in ASSETS:
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copyfile(os.path.join(SRC, a), dst)
 
+# lesson photos: Workbench serves episodes/fig/ next to the pages; credits stay under each photo
+os.makedirs(os.path.join(EP, 'fig'), exist_ok=True)
+for a in sorted(IMAGES):
+    shutil.copyfile(os.path.join(SRC, a), os.path.join(EP, 'fig', posixpath.basename(a)))
+
 # one zip of every learner file, keeping the week folders
 with zipfile.ZipFile(os.path.join(EP, 'data', ZIP_NAME), 'w', zipfile.ZIP_DEFLATED) as z:
     for w in WEEKS:
@@ -284,6 +307,6 @@ with zipfile.ZipFile(os.path.join(EP, 'data', ZIP_NAME), 'w', zipfile.ZIP_DEFLAT
     for a in ASSETS:
         zip_add(z, os.path.join(SRC, a), f'{ZIP_ROOT}/{a[len("assets/"):]}')
 
-print(len(WEEKS), 'week episodes written')
+print(len(WEEKS), 'week episodes written,', len(IMAGES), 'photos copied')
 for p in PROBLEMS:
     print('  PROBLEM:', p)
