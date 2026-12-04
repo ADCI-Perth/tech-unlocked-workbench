@@ -1,6 +1,6 @@
 ## Contributing
 
-This is the Workbench (website) version of ADCI's *Introduction to Computing* course. The course content is maintained in the course folder, `intro-to-computing`, and converted into this lesson with `scripts/convert_from_course.py`.
+This is the Workbench (website) version of ADCI's *Tech Unlocked* (Introduction to Computing) course. The course content is maintained in the course folder, `tech-unlocked`, and converted into this lesson with `scripts/convert_from_course.py`.
 
 ### Making changes
 

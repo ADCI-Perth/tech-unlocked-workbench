@@ -1,10 +1,10 @@
-# Introduction to Computing (Workbench version)
+# Tech Unlocked: Introduction to Computing (Workbench version)
 
-**Site:** https://adci-perth.github.io/intro-to-computing-workbench/
+**Site:** https://adci-perth.github.io/tech-unlocked-workbench/
 
-The website version of ADCI's six-week, browser-only beginner course *Introduction to Computing*, built with [The Carpentries Workbench](https://carpentries.github.io/sandpaper-docs/). It is a staging step before the course goes into Canvas.
+The website version of ADCI's six-week, browser-only beginner course *Tech Unlocked* (Introduction to Computing), built with [The Carpentries Workbench](https://carpentries.github.io/sandpaper-docs/). It is a staging step before the course goes into Canvas.
 
-The course content is maintained in the course folder, `intro-to-computing`. This folder holds the converted lesson. **It contains learner material only:** model answers, quiz pools and the tutor guide stay in the course folder.
+The course content is maintained in the course folder, `tech-unlocked`. This folder holds the converted lesson. **It contains learner material only:** model answers, quiz pools and the tutor guide stay in the course folder.
 
 ## Structure
 
@@ -23,7 +23,7 @@ The course content is maintained in the course folder, `intro-to-computing`. Thi
 With both folders side by side:
 
 ```bash
-python scripts/convert_from_course.py ../intro-to-computing .
+python scripts/convert_from_course.py ../tech-unlocked .
 ```
 
 This rewrites the week episodes and their files. It prints any link it could not map, and warns if a tutor-only file is mentioned. Other pages (home, setup, glossary, instructor notes, profiles, `config.yaml`) are edited by hand. If you add, remove or rename a section or a practice file, update `scripts/wb_meta.py`.

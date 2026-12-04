@@ -1,4 +1,4 @@
-# Episode metadata for the Workbench conversion of Introduction to Computing:
+# Episode metadata for the Workbench conversion of Tech Unlocked (Introduction to Computing):
 # week themes, timings, sections, bridges and practice tasks, with questions (q),
 # objectives (o) and key points (k) for each part.
 

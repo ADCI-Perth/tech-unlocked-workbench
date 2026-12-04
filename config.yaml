@@ -9,7 +9,7 @@ carpentry: 'adci'
 carpentry_description: "ADCI"
 
 # Overall title for pages.
-title: 'Introduction to Computing'
+title: 'Tech Unlocked: Introduction to Computing'
 
 # Short description used in the page metadata (sandpaper reads the key 'desc')
 desc: 'A six-week beginner course from ADCI (at most 6 hours a week, browser only) on how computers work, how data is stored and moved, and how computing affects society. It prepares learners for computing study in cyber security or data science.'
@@ -27,7 +27,7 @@ life_cycle: 'pre-alpha'
 license: 'To be confirmed (see LICENSE)'
 
 # Link to the source repository for this lesson
-source: 'https://github.com/ADCI-Perth/intro-to-computing-workbench'
+source: 'https://github.com/ADCI-Perth/tech-unlocked-workbench'
 
 # Default branch of your lesson
 branch: 'main'

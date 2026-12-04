@@ -2,7 +2,7 @@
 site: sandpaper::sandpaper_site
 ---
 
-**Introduction to Computing** is a six-week beginner course from the Australian Data and Cyber Institute (ADCI). It explains how computers work, how they store and move data, and how computing affects people and society. It prepares you for the computing units in a Bachelor of Cyber Security or a Bachelor of Data Science.
+**Tech Unlocked** (*Introduction to Computing*) is a six-week beginner course from the Australian Data and Cyber Institute (ADCI). It explains how computers work, how they store and move data, and how computing affects people and society. It prepares you for the computing units in a Bachelor of Cyber Security or a Bachelor of Data Science.
 
 It is for **complete beginners**, especially working adults who want to move into cyber security, data or computing. You do not need any technical background. Each week takes **6 hours or less**.
 

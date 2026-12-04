@@ -1,11 +1,11 @@
-"""Convert the Introduction to Computing course folder into Carpentries Workbench episodes: one episode per week.
+"""Convert the Tech Unlocked (Introduction to Computing) course folder into Carpentries Workbench episodes: one episode per week.
 Each week page holds the week overview, its sections, the Concepts Bridge and the practice task as level-2
 headings, so the Workbench menu shows Week N with 1.1, 1.2 ... underneath.
 
 Model answers, quiz pools and other tutor-only files are never copied: the site is for learners.
 
 Usage: python scripts/convert_from_course.py COURSE_FOLDER LESSON_FOLDER
-       python scripts/convert_from_course.py ../intro-to-computing ."""
+       python scripts/convert_from_course.py ../tech-unlocked ."""
 import os, posixpath, re, shutil, sys, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -14,7 +14,7 @@ from wb_meta import WEEKS, TIME, SECTIONS, BRIDGES, PRACTICE, PRACTICE_Q, ASSETS
 SRC, DST = sys.argv[1], sys.argv[2]
 EP = os.path.join(DST, 'episodes')
 ZIP_NAME = 'course-files.zip'
-ZIP_ROOT = 'IntroToComputing'
+ZIP_ROOT = 'TechUnlocked'
 PROBLEMS = []
 
 
