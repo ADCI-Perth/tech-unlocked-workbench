@@ -95,7 +95,13 @@ Take the Canvas quiz for Week 3 after you finish the Build. It has 6 questions d
 
 Submit at the end of the week:
 
-- `week3_lab.md` (or a Word or PDF copy): your completed [worksheet](files/week-3/week3_lab_worksheet.txt), with your software audit, command log, screenshot and reflection.
+- `week3_lab.docx` (or a PDF copy): your completed [worksheet](files/week-3/week3_lab_worksheet.docx) (Word file), with your software audit, command log, screenshot and reflection.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 Your tutor marks the portfolio. The quiz is marked automatically.
 
@@ -633,7 +639,7 @@ These are **folders**, so each group that may use a folder also needs **execute*
 
 Download single files here, or every course file at once in the [course files zip](data/course-files.zip). Worksheets download as plain text (`.txt`): open one in any text editor, and save your copy with the name the task gives.
 
-- [week3_lab_worksheet.txt](files/week-3/week3_lab_worksheet.txt)
+- [week3_lab_worksheet.docx](files/week-3/week3_lab_worksheet.docx)
 - [server.log](files/week-3/lab_files/server.log)
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::
@@ -644,7 +650,13 @@ Download single files here, or every course file at once in the [course files zi
 
 Audit the software on a real computer. Then use the Linux command line to set up the folders for an invented small office (Harbour Street Physio), search its server log for problems, and lock down its private files.
 
-Work in the [worksheet](files/week-3/week3_lab_worksheet.txt). Save your copy as `week3_lab.md`. Any text editor works, or you can copy it into Word or Google Docs and save it as a PDF.
+Download the [worksheet (Word file)](files/week-3/week3_lab_worksheet.docx) and fill it in. Save your copy as `week3_lab.docx`. It opens in Microsoft Word, in Word online or in Google Docs. If you have not used a Word file before, see *Filling in the Word worksheets* on the [course home page](index.md). You can hand in the Word file, or save it as a PDF and hand that in.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::::: callout
 

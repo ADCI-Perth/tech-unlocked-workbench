@@ -98,7 +98,13 @@ Take the Canvas quiz for Week 6 after you finish the Build. It has 6 questions d
 
 Submit at the end of the week:
 
-- `health_check.md` (or a Word or PDF copy): your completed [report template](files/week-6/health_check_template.txt), including your reflection.
+- `health_check.docx` (or a PDF copy): your completed [report template](files/week-6/health_check_template.docx) (Word file), including your reflection.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 Your tutor marks the portfolio. The quiz is marked automatically.
 
@@ -578,8 +584,8 @@ Here is **Liam Nguyen's** Saturday (another invented person). Write your answers
 
 Download single files here, or every course file at once in the [course files zip](data/course-files.zip). Worksheets download as plain text (`.txt`): open one in any text editor, and save your copy with the name the task gives.
 
-- [health_check_template.txt](files/week-6/health_check_template.txt)
-- [case_study.txt](files/week-6/case_study.txt)
+- [health_check_template.docx](files/week-6/health_check_template.docx)
+- [case_study.docx](files/week-6/case_study.docx)
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -590,7 +596,13 @@ Download single files here, or every course file at once in the [course files zi
 Carry out a short **IT and data health check** for Harbour Street Physio, the clinic from Weeks 3 and 5, and give the owner clear, practical advice. You will use something from every week of the course.
 
 1. Read the [case study](#week-6-case-study) (about 10 minutes). Everything you need is in it.
-2. Work in the [report template](files/week-6/health_check_template.txt). Save your copy as `health_check.md`. Any text editor works, or you can copy it into Word or Google Docs and save it as a PDF.
+2. Download the [report template (Word file)](files/week-6/health_check_template.docx) and fill it in. Save your copy as `health_check.docx`. It opens in Microsoft Word, in Word online or in Google Docs. If you have not used a Word file before, see *Filling in the Word worksheets* on the [course home page](index.md). You can hand in the Word file, or save it as a PDF and hand that in.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::::: callout
 

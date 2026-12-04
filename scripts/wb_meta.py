@@ -103,12 +103,12 @@ BRIDGES = {
 
 # Learner files for each practice task (relative to weeks/week-N/practice/). Model answers are never published.
 PRACTICE = {
-    1: dict(title='My computer profile', files=['computer_profile_template.md']),
-    2: dict(title='Data detective', files=['data_detective_worksheet.md', 'mystery_files/file_a.png', 'mystery_files/file_b.pdf', 'mystery_files/invoice.pdf']),
-    3: dict(title='Software audit and command-line lab', files=['week3_lab_worksheet.md', 'lab_files/server.log']),
-    4: dict(title='Algorithm design', files=['algorithm_design_worksheet.md']),
-    5: dict(title='Network investigation and online safety checklist', files=['network_investigation_worksheet.md']),
-    6: dict(title='Capstone: IT and data health check', files=['health_check_template.md', 'case_study.md'], extra_readme='case_study.md'),
+    1: dict(title='My computer profile', files=['computer_profile_template.docx']),
+    2: dict(title='Data detective', files=['data_detective_worksheet.docx', 'mystery_files/file_a.png', 'mystery_files/file_b.pdf', 'mystery_files/invoice.pdf']),
+    3: dict(title='Software audit and command-line lab', files=['week3_lab_worksheet.docx', 'lab_files/server.log']),
+    4: dict(title='Algorithm design', files=['algorithm_design_worksheet.docx']),
+    5: dict(title='Network investigation and online safety checklist', files=['network_investigation_worksheet.docx']),
+    6: dict(title='Capstone: IT and data health check', files=['health_check_template.docx', 'case_study.docx'], extra_readme='case_study.md'),
 }
 PRACTICE_Q = {
     1: (['Can I describe the computer I use every day?'], ['Profile a computer\'s parts, advise on an upgrade and build a short timeline.'], ['Knowing the parts of a computer helps you choose and fix them.']),

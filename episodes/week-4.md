@@ -95,7 +95,13 @@ Take the Canvas quiz for Week 4 after you finish the Build. It has 6 questions d
 
 Submit at the end of the week:
 
-- `algorithm_design.md` (or a Word or PDF copy): your completed [worksheet](files/week-4/algorithm_design_worksheet.txt), with your flowchart image, LMC screenshot and reflection.
+- `algorithm_design.docx` (or a PDF copy): your completed [worksheet](files/week-4/algorithm_design_worksheet.docx) (Word file), with your flowchart image, LMC screenshot and reflection.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 Your tutor marks the portfolio. The quiz is marked automatically.
 
@@ -656,7 +662,7 @@ One readable line became three instructions, then three numbers.
 
 Download single files here, or every course file at once in the [course files zip](data/course-files.zip). Worksheets download as plain text (`.txt`): open one in any text editor, and save your copy with the name the task gives.
 
-- [algorithm_design_worksheet.txt](files/week-4/algorithm_design_worksheet.txt)
+- [algorithm_design_worksheet.docx](files/week-4/algorithm_design_worksheet.docx)
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -666,7 +672,13 @@ Download single files here, or every course file at once in the [course files zi
 
 Design, draw and test an algorithm for a real business rule. Then compare two search algorithms, and change a machine-level program.
 
-Work in the [worksheet](files/week-4/algorithm_design_worksheet.txt). Save your copy as `algorithm_design.md`. Any text editor works, or you can copy it into Word or Google Docs and save it as a PDF.
+Download the [worksheet (Word file)](files/week-4/algorithm_design_worksheet.docx) and fill it in. Save your copy as `algorithm_design.docx`. It opens in Microsoft Word, in Word online or in Google Docs. If you have not used a Word file before, see *Filling in the Word worksheets* on the [course home page](index.md). You can hand in the Word file, or save it as a PDF and hand that in.
+
+:::::::::::::::::::::::::::::::::::::::: callout
+
+**Do this work yourself, not with AI.** Please do not use AI tools such as ChatGPT, Copilot or Gemini to answer the questions or write your work. You are learning a new skill, and you only learn it by working it out yourself. If AI gives you the answers, you miss the learning and you will get stuck in later weeks. If you are stuck, re-read the lesson, watch the video again or ask your tutor. Making mistakes while you practise is normal: it is how you learn. Your worksheet ends with a short declaration that the work is your own.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 ### The problem: the Bean There café loyalty card
 
